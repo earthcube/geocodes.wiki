@@ -25,6 +25,8 @@ Load Data to AWS Services
 * configure a tenant on geocodes-dev to use those services. 
    * use a beta or alpha earthcube.org DNS names
 
+### AWS Setup a Docker Swarm.
+
 ### Restructure services compose stack to aws (services-compose-aws.yaml)?
 * remove minio and blazegraph
 
