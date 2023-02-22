@@ -1,4 +1,4 @@
 Welcome to the geocodes wiki!
 
 Planning:
-* (Deploying to AWS)[Deploy To AWS Planning]
+* [Deploying to AWS](AWS_Planning)
