@@ -34,13 +34,15 @@ what AWS networking configurations do we have to be aware of? We have several st
 
 What data Volumes do we have to use? No longer need s3 or blazegraph volumes
 
-* services-compose-aws.yaml
+* [x] services-compose-aws.yaml 
   * traefik
   * sqarql
 * env.aws
-  * point to s3 and neptune
-* geocodes-compose-aws.yaml
+  * point to s3 and neptune (not yet ready)
+* geocodes-compose-secrets.yaml
   * networking and env variables.
 
 Do we create a portainer in AWS to manage the docker stacks?
+no. We can use portioner.geocodes-1.earthcube.edu
+
 
