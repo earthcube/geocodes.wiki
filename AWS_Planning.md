@@ -26,6 +26,7 @@ Load Data to AWS Services
    * use a beta or alpha earthcube.org DNS names
 
 ### AWS Setup a Docker Swarm.
+Done. Need to configure docker swarm to use a public ip address, so that outside portioner can find it.
 
 ### Restructure services compose stack to aws (services-compose-aws.yaml)?
 * remove minio and blazegraph
