@@ -46,4 +46,39 @@ What data Volumes do we have to use? No longer need s3 or blazegraph volumes
 Do we create a portainer in AWS to manage the docker stacks?
 no. We can use portioner.geocodes-1.earthcube.edu
 
+## Neptune:
+
+```
+sparql:
+    endpoint: http://earthcube-neptune-1102713714.us-west-2.elb.amazonaws.com:8182/sparql
+    authenticate: false
+    username: ""
+    password: ""
+```
+
+From Kevin:
+t is using AWS elastic load balancer, but honestly, if this goes to production, it might be better to do it with a reverse proxy (nginx or traefik) on the ubuntu instance. SSL would be easier with letsencrypt and save $15/mo.
+
+
+```
+Using nabu config file: /Users/valentin/development/dev_earthcube/gleanerio/gleaner/configs/aws_neptune_geocodes/nabu
+nabu prefix called
+ 100% |██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| (9/9, 1 it/s)        
+ 100% |██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| (3/3, 2 it/s)        
+ 100% |███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| (21/21, 2 it/s)         
+ 100% |████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| (21/21, 3 it/s)        
+
+Process finished with the exit code 0
+```
+
+### And is there stuff?
+
+```
+query_graph.py all_count_triples --graphendpoint http://earthcube-neptune-1102713714.us-west-2.elb.amazonaws.com:8182/sparql 
+INFO : Querying http://earthcube-neptune-1102713714.us-west-2.elb.amazonaws.com:8182/sparql using all_count_triples
+"tripelcount"
+"3317"
+```
+
+
 
