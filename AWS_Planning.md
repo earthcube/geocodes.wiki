@@ -80,5 +80,7 @@ INFO : Querying http://earthcube-neptune-1102713714.us-west-2.elb.amazonaws.com:
 "3317"
 ```
 
+notes
+  earthcube at geocodes-aws-dev.earthcube.org
 
 
