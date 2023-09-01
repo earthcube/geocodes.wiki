@@ -7,6 +7,9 @@ in portainer, log onto console for s3
 ## check:
 mc alias ls
 
+## how may files in a summoned directory
+`mc ls --summarize local/gleaner-wf/summoned/ssdbiodp`
+
 ## remove older than 30 days: (remove --dry-run once tested)
 
 `mc rm local/dvtest/summoned/geocodes_demo_datasets --older-than 30d -r --dangerous --dry-run --force `
