@@ -1,4 +1,8 @@
 We need a single location to organize our infrastructure monitoring.
+
+Step 2: Make sure we can provide a community view
+
+
 for each stack (aka aws, radiant, aws-dev):
 * scheduler view
 * what sources are loading
