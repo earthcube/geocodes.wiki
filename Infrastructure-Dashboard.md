@@ -1,8 +1,11 @@
 We need a single location to organize our infrastructure monitoring.
 for each stack (aka aws, radiant, aws-dev):
+* scheduler view
 * what sources are loading
   * ways to look at the logging for those source. Gleaner pull logs from Minio. Others pull info from minio
 * what sources are queued 
+* portainer
+  * what sources are running
 * simply show headless container logs to be sure it's not just failing).
 * quick html overview of the reports 
   * look in report bucket, list all and repos, let user click down to load an info page (which renders files from s3)
