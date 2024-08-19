@@ -19,7 +19,7 @@ PORTAINER_ READ ONLY API TOKEN FOR STACK
 use [docker.py](https://docker-py.readthedocs.io/en/stable/services.html), and the portainer docker endpoint.
 Example using a portainer api key in  [scheduler](https://github.com/earthcube/scheduler/blob/54d404262397fa2a7bbdaa5530e067132ff992bf/dagster/implnets/workflows/ingest/ingest/resources/gleanerio.py#L133-150).
 
-What sources are loading/queued: read tasks, and look for sch_ containers with a running|queued|failed (may not need this filter).
+What sources are loading/queued: read services, and look for sch_ services. Look at tasks properties in services with a running|queued|failed (may not need this filter).
 
 ### Headless: look for a container with headless in name: provide ability to query for logs.
 
