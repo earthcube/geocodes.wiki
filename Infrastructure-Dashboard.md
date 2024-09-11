@@ -19,6 +19,22 @@ for each stack (aka aws, radiant, aws-dev):
 * overall minio/s3
   * what are the file counts for each source in  path: summon
     * Ages of files (1 month or less), older than 1 month less than 6. older than 6
+* sources view
+  * tab (sources/tenants)
+        * sources list of sources from gleanerconfig.yaml
+            * ability to click on a source and see source details page
+        * tenant
+            * name of tenant, description
+            * link to client 
+            * sources with link to sources page
+            * link to open a sparqlgui page pointing to that graph
+* source details page (link to from sources view)
+    * name
+    * used in tenant
+    * good html rendering of the last s3/graph load report
+    * count of files in s3/summon
+    * file size for release and summarize
+    * good html rendering of some stats from reports
 
 This should use streamlit, since it's quick to develop. Secrets for each stack should be stored as secrets.
 
