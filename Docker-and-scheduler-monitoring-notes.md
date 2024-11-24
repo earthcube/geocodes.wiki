@@ -3,9 +3,11 @@
 
 ssh to server
 
+```
 sudo docker volume ls
 sudo docker volume inspect VOLUME_NAME
 sudo du -s -BG "Mountpoint"
+```
 
 ```shell
 ubuntu@ip-172-31-9-0:~$ sudo docker volume ls
