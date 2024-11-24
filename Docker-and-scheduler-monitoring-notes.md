@@ -1,3 +1,8 @@
+# docker image prune
+
+you can do this via the portainer ui, but this is the command line version
+
+```sudo docker image prune```
 
 # How to determine disk usage for the volumes
 
