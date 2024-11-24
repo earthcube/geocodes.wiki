@@ -33,3 +33,10 @@ ubuntu@ip-172-31-9-0:~$ sudo docker volume inspect graph
 ubuntu@ip-172-31-9-0:~$ sudo du -s -BG /var/lib/docker/volumes/graph/_data
 46G     /var/lib/docker/volumes/graph/_data
 ```
+
+more details on graph
+```
+sudo su root
+cd /var/lib/docker/volumes/graph/_data
+ls -al
+```
