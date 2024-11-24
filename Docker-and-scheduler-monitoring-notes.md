@@ -2,7 +2,12 @@
 
 you can do this via the portainer ui, but this is the command line version
 
-```sudo docker image prune```
+```
+sudo docker image prune
+...
+Total reclaimed space: 10.65GB
+```
+
 
 # How to determine disk usage for the volumes
 
