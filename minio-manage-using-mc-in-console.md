@@ -24,7 +24,10 @@ https://min.io/docs/minio/linux/reference/minio-mc/mc-find.html#find-objects-wit
 
 `mc find --metadata="X-Amz-Meta-Url=https://raw.githubusercontent.com/earthcube/GeoCODES-Metadata/main/metadata/Dataset/allgood/argo-20220707.json" local/dvtest/summoned/`
 
-lifecycle: (base) valentin@MacBook-Pro-9 ~ % mc ilm rule ls geocodes-aws/decoder
+## lifecycle: 
+You used to be able to do rules in the minioconsole.
+```
+~ % mc ilm rule ls geocodes-aws/decoder
 ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
 │ Expiration for latest version (Expiration)                                                                           │
 ├──────────────────────┬─────────┬───────────────────────────────────────┬──────┬────────────────┬─────────────────────┤
@@ -35,3 +38,55 @@ lifecycle: (base) valentin@MacBook-Pro-9 ~ % mc ilm rule ls geocodes-aws/decoder
 │ csv2ucrok4ts73a9dm8g │ Enabled │ milled                                │ -    │             14 │ false               │
 │ csv33vbok4ts73a9dm90 │ Enabled │ decoder/reports/*/bucketutil_urls.csv │ -    │             90 │ false               │
 └──────────────────────┴─────────┴───────────────────────────────────────┴──────┴────────────────┴─────────────────────┘
+```
+
+
+
+
+% mc ilm rule export geocodes-aws/decoder
+```json
+{
+ "Rules": [
+  {
+   "Expiration": {
+    "Days": 90
+   },
+   "ID": "csv2tqjok4ts73a9dm7g",
+   "Filter": {
+    "Prefix": "scheduler/logs"
+   },
+   "Status": "Enabled"
+  },
+  {
+   "Expiration": {
+    "Days": 180
+   },
+   "ID": "csv2tv3ok4ts73a9dm80",
+   "Filter": {
+    "Prefix": "graphs/archive"
+   },
+   "Status": "Enabled"
+  },
+  {
+   "Expiration": {
+    "Days": 14
+   },
+   "ID": "csv2ucrok4ts73a9dm8g",
+   "Filter": {
+    "Prefix": "milled"
+   },
+   "Status": "Enabled"
+  },
+  {
+   "Expiration": {
+    "Days": 90
+   },
+   "ID": "csv33vbok4ts73a9dm90",
+   "Filter": {
+    "Prefix": "decoder/reports/*/bucketutil_urls.csv"
+   },
+   "Status": "Enabled"
+  }
+ ]
+}
+```
