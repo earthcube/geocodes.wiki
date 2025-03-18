@@ -27,6 +27,7 @@ https://min.io/docs/minio/linux/reference/minio-mc/mc-find.html#find-objects-wit
 ## lifecycle: 
 You used to be able to do rules in the minioconsole.
 ```
+~ % mc ilm rule add geocodes-aws/decoder/scheduler/logs --expiry-days 90
 ~ % mc ilm rule ls geocodes-aws/decoder
 ┌──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
 │ Expiration for latest version (Expiration)                                                                           │
